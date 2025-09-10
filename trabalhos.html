@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Trabalhos</title>
+</head>
+
+<body class="bg-gray-950 text-gray-800">
+
+    <header class="bg-gray-50 p-4  fixed top-0 left-0 w-full z-50 ">
+        <div class="container mx-auto flex justify-between items-center ">
+
+            <!-- Logo visível apenas em telas grandes (lg+) -->
+            <div class="hidden lg:flex items-center space-x-4">
+
+                <img src="./img/2025_08_11_07_56_IMG_3687.JPG" alt="Foto de Joaquim" class="w-12 h-12 rounded-full object-cover" />
+
+
+                <h1 class="text-xl font-semibold text-blue-600">Joaquim Cunha</h1>
+
+
+
+            </div>
+
+
+
+
+            <!-- Botão hamburguer (visível apenas em telas pequenas)-->
+            <button id="menu-btn" class="md:hidden text-blue-600 text-2xl focus:outline-none font-bold">
+      ☰
+    </button>
+
+            <img src="./img/2025_08_11_07_56_IMG_3687.JPG" alt="Foto de Joaquim" class="w-10 h-10 rounded-full object-cover md:hidden ml-44" />
+
+
+            <nav>
+                <ul id="menu" class="hidden md:flex space-x-4">
+                    <li><a href="https://www.instagram.com/willy_05__/?__pwa=1#" class=" text-lg text-white bg-blue-600 rounded-lg px-4 py-2 hover:bg-blue-500 hover:text-white transition-colors duration-300 w-20 h-10 font-semibold ">Fale comigo</a></li>
+
+                    <li><a href="./páginainicial.html" class="text-blue-600 hover:text-blue-800">página inicial</a></li>
+                    <li><a href="https://www.mediafire.com/file/vhkyvv5qpkzqhyk/JoaquimCunha_Cv.pdf/file" class="text-blue-600 hover:text-blue-800">Baixar CV</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+
+    <div id="mobile-menu" class="fixed top-0 left-0 w-full h-full bg-gray-900 opacity-90 text-white transform -translate-x-full transition-transform duration-300 z-50 md:hidden ">
+        <div class="p-6">
+            <button onclick="fecharMenu()" class="text-white text-2xl mb-6">✕</button>
+            <nav class="space-y-4">
+                <a href="https://www.instagram.com/willy_05__/?__pwa=1#" class="block text-lg hover:text-blue-400 ">Fale comigo</a>
+
+                <a href="./páginainicial.html" class="block text-lg hover:text-blue-400">página inicial</a>
+                <a href="https://www.mediafire.com/file/vhkyvv5qpkzqhyk/JoaquimCunha_Cv.pdf/file" class="block text-lg hover:text-blue-400">Baixar CV</a>
+            </nav>
+        </div>
+    </div>
+
+
+
+    <section class="text-center py-12 mt-10 ">
+        <div class="container mx-auto space-y-8 ">
+
+
+
+
+
+            <img src="./img/GKDQ6374.JPG " alt="Descrição " class="w-full h-54 md:h-96 lg:h-[0px] object-cover hidden " />
+
+            <div class="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 px-2 bg-gray-950 ">
+                <!-- container1 -->
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden relative h-64  md:h-96 lg:h-[400px] ">
+                    <img src="./img/Mockup.JPG " alt="Descrição " class="absolute inset-0 w-full h-full object-cover " />
+
+                </div>
+
+                <!-- container2 -->
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden relative h-64 md:h-96 lg:h-[400px] ">
+                    <img src="./img/flyer01.JPG " alt="Descrição " class="absolute inset-0 w-full h-full object-cover " />
+
+
+                </div>
+
+
+
+
+                <!-- container3 -->
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden relative h-64 md:h-96 lg:h-[400px] ">
+                    <img src="./img/magoga da linda.jpg" alt="Descrição " class="absolute inset-0 w-full h-full object-cover " />
+
+                </div>
+
+                <!-- container4 -->
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden relative h-64 md:h-96 lg:h-[400px] ">
+
+                    <img src="./img/VENDA-DE-FILMES-E-JOGOS-PARA-PC.jpg" alt="Descrição " class="absolute inset-0 w-full h-full object-cover " />
+
+                </div>
+
+
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden relative h-64 md:h-96 lg:h-[400px] ">
+
+                    <img src="./img/logotipos.JPG " alt="Descrição " class="absolute inset-0 w-full h-full object-cover " />
+
+                </div>
+
+
+
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden relative h-64 md:h-96 lg:h-[400px] ">
+
+                    <img src="./img/tekari.jpg" alt="Descrição " class="absolute inset-0 w-full h-full object-cover " />
+
+                </div>
+
+            </div>
+        </div>
+
+
+    </section>
+    <script src="./trabalhos.js "></script>
+
+</body>
+
+</html>

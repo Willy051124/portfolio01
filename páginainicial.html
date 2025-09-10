@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-950 text-gray-800">
+
+    <header class="bg-gray-50 p-4  fixed top-0 left-0 w-full z-50 ">
+        <div class="container mx-auto flex justify-between items-center ">
+
+            <!-- Logo visível apenas em telas grandes (lg+) -->
+            <div class="hidden lg:flex items-center space-x-4">
+                <!-- Foto circular -->
+                <img src="./img/2025_08_11_07_56_IMG_3687.JPG" alt="Foto de Joaquim" class="w-12 h-12 rounded-full object-cover" />
+
+                <!-- Nome -->
+                <h1 class="text-xl font-semibold text-blue-600">Joaquim Cunha</h1>
+
+
+
+            </div>
+
+
+
+
+            <!-- Botão hamburguer (visível apenas em telas pequenas)-->
+            <button id="menu-btn" class="md:hidden text-blue-600 text-2xl focus:outline-none font-bold">
+      ☰
+    </button>
+
+            <img src="./img/2025_08_11_07_56_IMG_3687.JPG" alt="Foto de Joaquim" class="w-10 h-10 rounded-full object-cover md:hidden ml-44" />
+
+            <!-- Menu principal (horizontal em telas médias+) -->
+            <nav>
+                <ul id="menu" class="hidden md:flex space-x-4">
+                    <li><a href="https://www.instagram.com/willy_05__/?__pwa=1#" class=" text-lg text-white bg-blue-600 rounded-lg px-4 py-2 hover:bg-blue-500 hover:text-white transition-colors duration-300 w-20 h-10 font-semibold ">Fale comigo</a></li>
+
+                    <li><a href="./trabalhos.html" class="text-blue-600 hover:text-blue-800">Trabalhos</a></li>
+                    <li><a href="https://www.mediafire.com/file/vhkyvv5qpkzqhyk/JoaquimCunha_Cv.pdf/file" class="text-blue-600 hover:text-blue-800">Baixar CV</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Menu mobile lateral (ocupa toda a tela) -->
+    <div id="mobile-menu" class="fixed top-0 left-0 w-full h-full bg-gray-900 opacity-90 text-white transform -translate-x-full transition-transform duration-300 z-50 md:hidden ">
+        <div class="p-6">
+            <button onclick="fecharMenu()" class="text-white text-2xl mb-6">✕</button>
+            <nav class="space-y-4">
+                <a href="https://www.instagram.com/willy_05__/?__pwa=1#" class="block text-lg hover:text-blue-400 ">Fale comigo</a>
+
+                <a href="./trabalhos.html" class="block text-lg hover:text-blue-400">Trabalhos</a>
+                <a href="https://www.mediafire.com/file/vhkyvv5qpkzqhyk/JoaquimCunha_Cv.pdf/file" class="block text-lg hover:text-blue-400">Baixar CV</a>
+            </nav>
+        </div>
+    </div>
+
+
+    <div id="carousel" class="relative w-full h-96 overflow-hidden">
+        <img id="slide1" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000" />
+        <img id="slide2" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000" />
+
+        <div class="relative z-20 text-white p-8">
+            <h1 class="text-4xl font-bold mt-24 font-light">Bem-vindo ao meu</h1>
+            <h2 class="font-bold text-4xl text-white">portfólio</h2>
+            <h2 id="typewrite" class="text-3xl mt-10 font-semibold"></h2>
+        </div>
+    </div>
+
+
+
+
+
+    <section class="text-center py-12 mt-10 ">
+        <div class="container mx-auto space-y-8 ">
+
+
+
+
+
+            <img src="./img/GKDQ6374.JPG " alt="Descrição " class="w-full h-54 md:h-96 lg:h-[0px] object-cover hidden " />
+
+            <div class="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 px-2 bg-gray-950 ">
+                <!-- container1 -->
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden relative h-64  md:h-96 lg:h-[400px] ">
+                    <img src="https://cristolucifer.com.br/wp-content/uploads/2023/03/Informatica-02.jpg " alt="Descrição " class="absolute inset-0 w-full h-full object-cover " />
+                    <div class="relative z-10 p-6 bg-black/50 text-white ">
+                        <h3 class="text-xl font-semibold mb-2 ">Programação</a>
+                        </h3>
+                        <p>DEV WEB front-end</p>
+                        <p class="text-white underline "><a href="# ">Saber mais...</a></p>
+                    </div>
+                </div>
+
+                <!-- container2 -->
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden relative h-64 md:h-96 lg:h-[400px] ">
+                    <img src="https://electronicshacks.com/wp-content/uploads/2023/03/arduino-iot-projects-2.png " alt="Descrição " class="absolute inset-0 w-full h-full object-cover " />
+                    <div class="relative z-10 p-6 bg-black/50 text-white ">
+                        <h3 class="text-xl font-semibold mb-2 ">Electrônica</h3>
+
+                        <p>IOT, Reparação básica de eletrodomesticos</p>
+                        <p class="text-white underline "><a href="# ">Saber mais...</a></p>
+
+                    </div>
+
+                </div>
+
+
+
+
+                <!-- container3 -->
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden relative h-64 md:h-96 lg:h-[400px] ">
+                    <img src="https://www.oespecialista.bsb.br/wp-content/uploads/2020/09/Fusao-de-Fibra-Optica-765x510.jpg " alt="Descrição " class="absolute inset-0 w-full h-full object-cover " />
+                    <div class="relative z-10 p-6 bg-black/50 text-white ">
+                        <h3 class="text-xl font-semibold mb-2 ">Telecomunicações </h3>
+                        <p>Fusão e emenda de fibras ópticas / montagem de antenas parabolicas</p>
+                        <p class="text-white underline "><a href="# ">Saber mais...</a></p>
+                    </div>
+                </div>
+
+                <!-- container4 -->
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden relative h-64 md:h-96 lg:h-[400px] ">
+
+                    <img src="./img/logotipos.JPG " alt="Descrição " class="absolute inset-0 w-full h-full object-cover " />
+                    <div class="relative z-10 p-6 bg-black/50 text-white ">
+                        <h3 class="text-xl font-semibold mb-2 ">Design Gráfico / Design Motion e Social Media<br> </h3>
+                        <p>Logotipos já feitos</p>
+                        <p class="text-white underline "><a href="./trabalhos.html">Saber mais...</a></p>
+                    </div>
+                </div>
+
+
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden relative h-64 md:h-96 lg:h-[400px] ">
+
+                    <img src="./img/logotipos.JPG " alt="Descrição " class="absolute inset-0 w-full h-full object-cover " />
+                    <div class="relative z-10 p-6 bg-black/50 text-white ">
+                        <h3 class="text-xl font-semibold mb-2 ">Design Gráfico / Design Motion e Social Media<br> </h3>
+                        <p>Logotipos já feitos</p>
+                        <p class="text-white underline "><a href="# ">Saber mais...</a></p>
+                    </div>
+                </div>
+
+
+
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden relative h-64 md:h-96 lg:h-[400px] ">
+
+                    <img src="./img/logotipos.JPG " alt="Descrição " class="absolute inset-0 w-full h-full object-cover " />
+                    <div class="relative z-10 p-6 bg-black/50 text-white ">
+                        <h3 class="text-xl font-semibold mb-2 ">Design Gráfico / Design Motion e Social Media<br> </h3>
+                        <p>Logotipos já feitos</p>
+                        <p class="text-white underline "><a href="# ">Saber mais...</a></p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+    </section>
+
+
+
+
+
+
+    <section id="sobre " class="py-20 animate-fade-slide ">
+        <div class="container mx-auto px-6 ">
+            <div class="text-center mb-16 ">
+                <h2 class="text-4xl font-bold mb-4 ">
+                    Sobre <span class="gradient-text ">Mim</span>
+                </h2>
+                <p class="text-xl text-[var(--text-secondary)] max-w-2xl mx-auto text-justify">
+                    Profissional multidisciplinar com mais de 4 anos de experiência em tecnologia
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-center ">
+                <!-- Texto sobre mim -->
+                <div class="space-y-6 text-justify">
+                    <p class="text-lg text-[var(--text-secondary)] leading-relaxed ">
+                        Sou um profissional apaixonado por tecnologia, com formação em Engenharia de Electrônica & Telecomunicações. Combino conhecimento técnico profundo com criatividade para entregar soluções inovadoras.
+                    </p>
+                    <p class="text-lg text-[var(--text-secondary)] leading-relaxed ">
+                        Minha experiência abrange desde o desenvolvimento de aplicações web modernas até o design de sistemas, sempre focando na experiência do usuário e na qualidade técnica.
+                    </p>
+
+                    <div class="flex flex-wrap gap-4 ">
+                        <div class="glass-card px-6 py-3 bg-gray-900 text-blue-500 transition-all duration-300 hover:border-blue-600 rounded-2xl hover:text-white hover:shadow-blue-500/50 hover:scale-105 ">
+                            <span class="text-2xl font-bold ">+1.000</span>
+                            <p class="font-light">Trabalhos de Design entregues</p>
+                        </div>
+                        <div class="glass-card px-6 py-3 bg-gray-900 text-blue-500 transition-all duration-300 hover:border-blue-600 rounded-2xl hover:text-white hover:shadow-blue-500/50 hover:scale-105 ">
+                            <span class="text-2xl font-bold ">+4</span>
+                            <p class="font-light">Anos de Exp.</p>
+                        </div>
+                        <div class="glass-card px-6 py-3 bg-gray-900 text-blue-500 transition-all duration-300 hover:border-blue-600 rounded-2xl hover:text-white hover:shadow-blue-500/50 hover:scale-105 ">
+                            <span class="text-2xl font-bold ">+50</span>
+                            <p class="font-light">Clientes</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experiências profissionais -->
+                <div class="space-y-6 ">
+                    <h3 class="text-2xl font-semibold mb-6 ">Experiência Profissional</h3>
+
+                    <div class="glass-card p-6 transition-all duration-300 border border-white text-blue-500 hover:border-blue-600 rounded-2xl ">
+                        <div class="flex items-start space-x-4 ">
+                            <div class="bg-gray-800 text-blue-600 px-3 py-1 rounded-full font-bold text-sm ">2024</div>
+                            <div class="flex-1 ">
+                                <h4 class="font-semibold text-lg ">Desenvolvedor frontend junior</h4>
+                                <p class="font-light ">PontoCode</p>
+                                <p class="mt-2 font-light">Trabalho com dev web a mais de 1 ano</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card p-6 transition-all duration-300 border border-white text-blue-500 hover:border-blue-600 rounded-2xl ">
+                        <div class="flex items-start space-x-4 ">
+                            <div class="bg-gray-800 text-blue-600 px-3 py-1 rounded-full font-bold text-sm ">2022</div>
+                            <div class="flex-1 ">
+                                <h4 class="font-semibold text-lg ">Técnico Telecomunicações</h4> <br>
+                                <p class="font-light">Freelancer</p>
+                                <p class="mt-2 font-light">Montagem de Antenas P.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card p-6 transition-all duration-300 border border-white text-blue-500 hover:border-blue-600 rounded-2xl ">
+                        <div class="flex items-start space-x-4 ">
+                            <div class="bg-gray-800 text-blue-600 px-3 py-1 rounded-full font-bold text-sm ">2021</div>
+                            <div class="flex-1 ">
+                                <h4 class="font-semibold text-lg ">Designer gráfico</h4>
+
+
+                                <p class="mt-2 font-light">Projetos de identidade visual</p>
+                                <p class="mt-2 font-light">Logotipos | Banner e Flayers</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <footer class="py-12 border-t border-[var(--border-color)] bg-gray-800 text-gray-950 ">
+        <div class="container mx-auto px-6 ">
+            <div class="grid md:grid-cols-3 gap-8 items-center ">
+
+
+                <div>
+                    <h3 class="text-xl font-bold gradient-text code-font mb-4 ">
+                        &lt;Joaquim Cunha/&gt;
+                    </h3>
+                    <p class="text-[var(--text-secondary)] ">
+                        Contactos: +244 951672276
+                    </p>
+                    <p class="text-[var(--text-secondary)] ">
+                        Contactos: +244 929205131
+                    </p>
+
+                </div>
+
+                <div class="flex gap-8">
+                    <a href="https://www.instagram.com/willy_05__/?__pwa=1# "> <i class="fa-brands fa-instagram text-3xl "></i></a>
+                    <a href="https://www.tiktok.com/@willyrich20?_t=ZM-8zQHsoFk3iH&_r=1 "> <i class="fa-brands fa-tiktok text-3xl "></i></a>
+                    <a href="# "> <i class="fa-brands fa-whatsapp text-3xl "></i></a>
+
+                </div>
+
+                <!-- Coluna 3: Direitos -->
+                <div class="text-center md:text-right ">
+                    <p class="text-[var(--text-secondary)] " id="copyright "></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="./paginainicial.js "></script>
+</body>
+
+</html>
